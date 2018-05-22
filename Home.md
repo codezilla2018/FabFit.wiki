@@ -9,7 +9,8 @@ Here I ll share How i developed this application .So it will helpful for the con
 which is nicely written about common mistakes and solution.
 
 ## 2.Login / Signup
-I chose the firebase as the database where i don't need to write a backend logic and it's faster and we can get analytics.
+> Don't reinvent the wheel
+So I chose the firebase as the database where i don't need to write a backend logic and it's faster and we can get analytics.
 Further Contributors can extend to social network mobile logins too.
 
 Firebase provide best and optimized UI for authentication follow [here](https://github.com/firebase/FirebaseUI-Android)
